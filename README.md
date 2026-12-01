@@ -1,5 +1,7 @@
 # 梅泓奕 (Hongyi Mei)
 
+> GitHub：[@luxiaoling-xyy](https://github.com/luxiaoling-xyy)（本人账号，用于展示资料）
+
 土木工程本科 | 求职方向：AIGC / AI 数据评估 / 教育
 
 - 邮箱：meihongyi6@gmail.com
