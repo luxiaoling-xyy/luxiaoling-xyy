@@ -1,16 +1,17 @@
-## Hi there 👋
+# 梅泓奕 (Hongyi Mei)
 
-<!--
-**luxiaoling-xyy/luxiaoling-xyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+土木工程本科 | 求职方向：AIGC / AI 数据评估 / 教育
 
-Here are some ideas to get you started:
+- 邮箱：meihongyi6@gmail.com
+- 所在地：中国 湖南 岳阳
+- 语言：中文（母语）、英语（基础读写）
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 技能
+
+- **Excel 数据处理**：批量整理、清洗与核对，按规范逐条校验
+- **AI Agent / AIGC 工作流**：LLM 应用搭建与调试、提示词编写、多 Agent 流程设计与排错
+- **文本标注与评估**：按评分准则判断模型回答、标注数据、复审他人产出
+
+## 关注方向
+
+LLM 中文评估数据、模型回答质量审核、结构化标注与质量把关。
